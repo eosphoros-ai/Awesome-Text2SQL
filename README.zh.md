@@ -547,6 +547,11 @@ for Text-to-SQL
   ![last commit](https://img.shields.io/github/last-commit/hiyouga/LLaMA-Efficient-Tuning?color=green)
   - 这是一个易于使用的LLM微调框架，支持LLaMA-2、BLOOM、Falcon、Baichuan、Qwen、ChatGLM2等。
 
+- [COSMO DataMind](https://github.com/cosmoplat-opensource/cosmo-datamind)
+[![GitHub Repo stars](https://img.shields.io/github/stars/cosmoplat-opensource/cosmo-datamind?style=social)](https://github.com/cosmoplat-opensource/cosmo-datamind/stargazers)
+![last commit](https://img.shields.io/github/last-commit/cosmoplat-opensource/cosmo-datamind?color=green)
+  - 面向工业数据库、以本体为依据的 Text-to-SQL 工作台。指标的计算规则（公式、统计范围、时间列）登记在本体里，问题命中多种口径时先追问再生成 SQL；表关联只走经数据核验的关系，执行前检查会拦下关联后的扇出重复计数。提供 MCP 服务（`uvx cosmo-datamind-mcp`）和自带合成制造业数据库的 Docker 镜像，Apache-2.0 协议。
+
 ## 🔗 引用
 如果您发现`Text2SQL`对您的研究或开发有用，请引用以下<a href="https://arxiv.org/abs/2406.11434" target="_blank">论文</a>：
 

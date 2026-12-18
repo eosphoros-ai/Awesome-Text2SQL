@@ -556,6 +556,11 @@ for Text-to-SQL
 ![last commit](https://img.shields.io/github/last-commit/datrics-ai/text2sql?color=green)
   - Datrics Text2SQL is an open-source framework that uses a tuned RAG pipeline to generate SQL queries from natural language. It focuses on accurate schema retrieval, resolving ambiguous documentation, and improving generalization on real-world queries.
 
+- [COSMO DataMind](https://github.com/cosmoplat-opensource/cosmo-datamind)
+[![GitHub Repo stars](https://img.shields.io/github/stars/cosmoplat-opensource/cosmo-datamind?style=social)](https://github.com/cosmoplat-opensource/cosmo-datamind/stargazers)
+![last commit](https://img.shields.io/github/last-commit/cosmoplat-opensource/cosmo-datamind?color=green)
+  - An ontology-grounded Text-to-SQL workbench for industrial databases. Metric definitions (formula, scope, time column) are registered in an ontology, and when a question matches several definitions the system asks which one before running SQL. Joins are restricted to relationships verified against the data, and a pre-execution check rejects fan-out double counting. Ships an MCP server (`uvx cosmo-datamind-mcp`) and a Docker image with a synthetic manufacturing database. Apache-2.0.
+
 ## 🔗 Citation
  If you find `Text2SQL` useful for your research or development, please cite the following <a href="https://arxiv.org/abs/2406.11434" target="_blank">paper</a>:
 
