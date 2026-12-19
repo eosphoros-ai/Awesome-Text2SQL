@@ -530,6 +530,9 @@ for Text-to-SQL
 - [QueryWeaver](https://github.com/FalkorDB/QueryWeaver)
   - QueryWeaver is an open-source graph-powered Text-to-SQL engine that leverages a semantic layer to bridge the gap between natural language and complex relational databases. By mapping database schemas into knowledge graphs using FalkorDB, it provides superior contextual understanding for intricate joins and business logic. The library supports PostgreSQL and MySQL and includes a built-in MCP (Model Context Protocol) server, making it easily integrable into agentic workflows and LLM-based tools like Claude or Cursor.
 
+- [schemagate](https://github.com/ashishsinha1602/schemagate)
+  - schemagate is a schema-selection library for text-to-SQL on large databases. For each question it picks the few tables and join paths the SQL needs, so the LLM gets a short, relevant schema instead of the whole catalog, and it hides tables and columns the caller's role may not see. It works with any SQLAlchemy database (PostgreSQL, MySQL, SQL Server, Oracle, SQLite and more) and ships a Python API, a CLI and an MCP server, with LangChain and LlamaIndex integrations.
+
 ## 🔧 Practice Project
 - [DB-GPT-Hub](https://github.com/eosphoros-ai/DB-GPT-Hub) 
 [![GitHub Repo stars](https://img.shields.io/github/stars/eosphoros-ai/DB-GPT-Hub?style=social)](https://github.com/eosphoros-ai/DB-GPT-Hub/stargazers)
